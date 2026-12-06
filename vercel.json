@@ -1,1 +1,1 @@
-{ "cleanUrls": true, "rewrites": [{ "source": "/en", "destination": "/index-en.html" }] }
+{ "cleanUrls": true, "rewrites": [{ "source": "/en", "destination": "/index-en" }] }
